@@ -26,7 +26,7 @@ function collectRevealTargets() {
       ".case-gallery__item",
       ".project-teaser",
       ".clients__intro",
-      ".clients__marquee",
+      ".clients__grid",
       ".testimonials__intro",
       ".section-header",
       ".contact-atelier__hero",
@@ -78,7 +78,7 @@ function assignDirections(targets) {
       return;
     }
 
-    if (el.matches(".clients__marquee, .clients__intro, .section-header, .testimonials__intro")) {
+    if (el.matches(".clients__grid, .clients__intro, .section-header, .testimonials__intro")) {
       el.setAttribute("data-reveal", "up");
       return;
     }

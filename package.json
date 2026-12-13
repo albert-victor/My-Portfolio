@@ -3,9 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "optimize:images": "node scripts/optimize-images.mjs"
+    "preview": "node scripts/preview.mjs",
+    "optimize:images": "node scripts/optimize-images.mjs",
+    "capture:desktop": "node scripts/capture-website-desktop.mjs",
+    "capture:mobile": "node scripts/capture-website-mobile.mjs",
+    "mobile:fallback": "node scripts/generate-website-mobile-fallback.mjs"
   },
   "devDependencies": {
+    "playwright": "^1.49.1",
     "sharp": "^0.34.3"
   }
 }

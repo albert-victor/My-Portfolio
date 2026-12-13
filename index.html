@@ -37,7 +37,7 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png" />
-    <link rel="stylesheet" href="css/main.css?v=20260816b" />
+    <link rel="stylesheet" href="css/main.css?v=20261213c" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -393,6 +393,26 @@
         </div>
       </section>
 
+      <section class="creative-works" id="creative-works" aria-labelledby="creative-works-title">
+        <div class="creative-works__intro container">
+          <p class="creative-works__eyebrow">Graphics</p>
+          <h2 class="creative-works__title" id="creative-works-title">My creative works</h2>
+          <p class="creative-works__lead">
+            Campaigns and posters made for real brands.
+          </p>
+          <a class="btn btn--secondary creative-works__cta" href="work/graphics.html">View full gallery</a>
+        </div>
+        <div class="poster-showcase">
+          <div class="poster-showcase__viewport" data-poster-carousel tabindex="0" aria-roledescription="carousel" aria-label="Scrolling poster gallery">
+            <div class="poster-showcase__scene">
+              <div class="poster-showcase__rig">
+                <div class="poster-showcase__track" data-poster-track></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="testimonials" aria-labelledby="testimonials-title">
         <div class="testimonials__intro container">
           <p class="testimonials__eyebrow">Testimonials</p>
@@ -495,6 +515,10 @@
               <span class="clients__name">Safaris &amp; Bush Retreats</span>
             </li>
             <li class="clients__item">
+              <div class="clients__card"><img src="assets/clients/Meleji%20Homestays%20Arusha.jpg" alt="" width="160" height="80" loading="lazy" /></div>
+              <span class="clients__name">Meelji Homestays Arusha</span>
+            </li>
+            <li class="clients__item">
               <div class="clients__card"><img src="assets/clients/wildgaze-safaris.png" alt="" width="160" height="80" loading="lazy" /></div>
               <span class="clients__name">Wild Gaze Safaris</span>
             </li>
@@ -568,24 +592,14 @@
             </p>
           </header>
 
-          <div class="grid grid--3">
-            <a
-              class="project-teaser"
-              href="work/mwongozo-smart.html"
-              data-discipline="engineering"
-            >
+          <div class="grid grid--3 proof-mix">
+            <a class="project-teaser" href="work/mwongozo-smart.html" data-discipline="engineering">
               <div class="project-teaser__media">
-                <img
-                  src="assets/images/projects/covers/mwongozo.jpg"
-                  alt="MWONGOZO SMART admission guidance platform preview"
-                  width="800"
-                  height="500"
-                  loading="lazy"
-                />
+                <img src="assets/images/projects/covers/mwongozo.jpg" alt="MWONGOZO SMART admission guidance platform preview" width="800" height="500" loading="lazy" />
               </div>
               <div class="project-teaser__body">
                 <div class="tag-list">
-                  <span class="tag tag--accent">Engineering</span>
+                  <span class="tag tag--accent">Systems</span>
                 </div>
                 <div class="project-teaser__rating eng-card__rating eng-card__rating--top" aria-label="Rated 5.0 out of 5">
                   <span class="eng-card__stars" style="--rating: 5" aria-hidden="true"></span>
@@ -597,45 +611,54 @@
               </div>
             </a>
 
-            <a
-              class="project-teaser"
-              href="https://safariandbushretreats.com"
-              data-discipline="web design"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              <div class="project-teaser__media">
-                <img
-                  src="assets/images/projects/covers/safari-bush.jpg"
-                  alt="Safaris &amp; Bush Retreats website preview"
-                  width="800"
-                  height="500"
-                  loading="lazy"
-                />
-              </div>
-              <div class="project-teaser__body">
-                <div class="tag-list">
-                  <span class="tag">Web</span>
+            <a class="eng-card eng-card--slice web-card web-card--scene-clay" href="https://safariandbushretreats.com" rel="noopener noreferrer" target="_blank">
+              <div class="eng-card__top web-card__top">
+                <div class="web-card__veil" aria-hidden="true"></div>
+                <div class="showcase">
+                  <div class="showcase__devices">
+                    <figure class="showcase__macbook">
+                      <div class="showcase__lid">
+                        <div class="showcase__bezel">
+                          <span class="showcase__notch" aria-hidden="true"></span>
+                          <div class="showcase__screen">
+                            <img class="showcase__desktop-shot" src="assets/images/websites-desktop/safari-bush-retreats.webp" alt="Safaris &amp; Bush Retreats – desktop" width="1280" height="800" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/websites-preview/Safari and bush retreats.webp'" />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="showcase__hinge" aria-hidden="true"></div>
+                      <div class="showcase__base" aria-hidden="true"></div>
+                      <div class="showcase__foot" aria-hidden="true"></div>
+                    </figure>
+                    <figure class="showcase__phone" aria-label="Mobile view – Safaris &amp; Bush Retreats">
+                      <div class="showcase__phone-screen">
+                        <img class="showcase__mobile-shot" src="assets/images/websites-mobile/safari-bush-retreats.webp" alt="" width="390" height="844" loading="lazy" decoding="async" aria-hidden="true" onerror="this.onerror=null;this.src='assets/images/websites-preview/Safari and bush retreats.webp'" />
+                      </div>
+                    </figure>
+                  </div>
                 </div>
-                <h3 class="project-teaser__title">Safaris &amp; Bush Retreats</h3>
-                <p class="project-teaser__meta">2025 · Safari &amp; bush retreats · Tanzania</p>
-                <span class="project-teaser__cta">View live site</span>
+              </div>
+              <div class="eng-card__panel">
+                <span class="eng-card__initial" aria-hidden="true">S</span>
+                <div class="eng-card__body">
+                  <span class="eng-card__tag web-card__tag">Web</span>
+                  <div class="eng-card__rating eng-card__rating--top" aria-label="Rated 5.0 out of 5">
+                    <span class="eng-card__stars" style="--rating: 5.0" aria-hidden="true"></span>
+                    <span class="eng-card__score">5.0</span>
+                  </div>
+                  <h3 class="eng-card__title">Safaris &amp; Bush Retreats</h3>
+                  <p class="eng-card__text">Live tourism site for safari and bush retreat experiences.</p>
+                  <span class="web-card__cta">
+                    <span class="web-card__cta-text">View live site</span>
+                    <svg class="web-card__cta-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/icons/ui/sprite.svg#icon-external"></use></svg>
+                    <span class="web-card__cta-glow" aria-hidden="true"></span>
+                  </span>
+                </div>
               </div>
             </a>
 
-            <a
-              class="project-teaser"
-              href="work/graphics.html"
-              data-discipline="design"
-            >
+            <a class="project-teaser" href="work/graphics.html" data-discipline="design">
               <div class="project-teaser__media">
-                <img
-                  src="assets/images/projects/covers/graphics.jpg"
-                  alt="Graphics and social media design preview"
-                  width="800"
-                  height="500"
-                  loading="lazy"
-                />
+                <img src="assets/images/projects/covers/graphics.jpg" alt="Graphics and social media design preview" width="800" height="500" loading="lazy" />
               </div>
               <div class="project-teaser__body">
                 <div class="tag-list">
@@ -839,6 +862,6 @@
       </div>
     </footer>
 
-    <script type="module" src="js/main.js?v=20260816"></script>
+    <script type="module" src="js/main.js?v=20261213a"></script>
   </body>
 </html>

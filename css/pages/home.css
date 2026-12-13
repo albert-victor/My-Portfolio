@@ -15,6 +15,14 @@
   justify-content: center;
 }
 
+.page--home .proof-mix {
+  align-items: stretch;
+}
+
+.page--home .proof-mix .web-card {
+  height: 100%;
+}
+
 .page--home .section[aria-labelledby="about-teaser-title"] .section-header {
   text-align: left;
   margin-inline: 0;
@@ -470,15 +478,15 @@ html[data-theme="dark"] .clients {
   padding: 0.4rem 0.55rem;
   overflow: hidden;
   border-radius: 0.75rem;
-  border: 1px solid var(--color-border);
-  background: var(--color-bg-elevated);
-  box-shadow: var(--shadow-card);
+  border: none;
+  background: transparent;
+  box-shadow: none;
   transition: box-shadow 420ms var(--ease-out);
 }
 
 html[data-theme="dark"] .clients__card {
-  background: #ffffff;
-  border-color: color-mix(in srgb, var(--color-border) 55%, #ffffff);
+  background: transparent;
+  border-color: transparent;
 }
 
 .clients__card--on-dark {
@@ -492,7 +500,7 @@ html[data-theme="dark"] .clients__card--on-dark {
 }
 
 .clients__item:hover .clients__card {
-  box-shadow: 0 12px 28px rgba(12, 17, 22, 0.14);
+  box-shadow: none;
 }
 
 .clients__card img {
@@ -503,6 +511,17 @@ html[data-theme="dark"] .clients__card--on-dark {
   max-height: 100%;
   object-fit: contain;
   object-position: center;
+  opacity: 0.72;
+  filter: grayscale(70%);
+  transition:
+    opacity 420ms var(--ease-out),
+    filter 420ms var(--ease-out);
+}
+
+.clients__item:hover .clients__card img,
+.clients__item:focus-within .clients__card img {
+  opacity: 0.92;
+  filter: grayscale(15%);
 }
 
 .clients__card--logo-lg img {

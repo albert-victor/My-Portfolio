@@ -48,13 +48,25 @@ function collectRevealTargets() {
     if (
       el.matches("main > section") &&
       el.querySelector(
-        ".spec-card, .project-teaser, .field-card, .gallery-item, .stack-item, .service-card, .clients__intro"
+        ".spec-card, .project-teaser, .field-card, .eng-card, .gallery-item, .stack-item, .service-card, .clients__intro"
       )
     ) {
       el.removeAttribute("data-reveal");
       el.classList.remove("is-revealed");
       return;
     }
+
+    // Device mockups use absolute layout — reveal the panel, not the whole card.
+    if (el.matches(".web-card")) {
+      seen.add(el);
+      const panel = el.querySelector(".eng-card__panel");
+      if (panel && !seen.has(panel)) {
+        seen.add(panel);
+        targets.push(panel);
+      }
+      return;
+    }
+
     seen.add(el);
     targets.push(el);
   });
@@ -71,7 +83,7 @@ function assignDirections(targets) {
 
     if (
       el.matches(
-        ".spec-card, .eng-card, .field-card, .gallery-item, .case-gallery__item, .project-teaser, .work-grid__item, .service-card, .stack-item"
+        ".spec-card, .eng-card, .eng-card__panel, .field-card, .gallery-item, .case-gallery__item, .project-teaser, .work-grid__item, .service-card, .stack-item"
       )
     ) {
       el.setAttribute("data-reveal", "up");

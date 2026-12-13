@@ -1,0 +1,183 @@
+/* Our creative works — cinematic poster wall */
+
+.creative-works {
+  background: var(--color-bg);
+  padding-top: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.creative-works__intro {
+  text-align: center;
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.creative-works__eyebrow {
+  margin: 0 auto var(--space-2);
+  font-size: 0.8rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--color-accent);
+  animation: creative-eyebrow-in 0.9s var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)) both;
+}
+
+@keyframes creative-eyebrow-in {
+  from {
+    opacity: 0;
+    letter-spacing: 0.55em;
+    transform: translateY(0.35rem);
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.22em;
+    transform: none;
+  }
+}
+
+.creative-works__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.creative-works__lead {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: 1.55;
+  max-width: 46ch;
+  margin-inline: auto;
+}
+
+.creative-works__cta {
+  margin-top: var(--space-4);
+}
+
+.poster-showcase {
+  --showcase-h: min(78vh, 740px);
+  position: relative;
+  isolation: isolate;
+  width: auto;
+  height: var(--showcase-h);
+  margin-inline: clamp(0.65rem, 2.8vw, 2rem);
+  margin-bottom: clamp(1.5rem, 4vw, 2.75rem);
+  border-radius: 1.35rem 1.35rem 50% 50% / 1.1rem 1.1rem 11% 11%;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 45%, rgba(10, 125, 117, 0.14), transparent 62%),
+    radial-gradient(ellipse 50% 40% at 80% 10%, rgba(10, 125, 117, 0.08), transparent 55%),
+    linear-gradient(180deg, #f3f5f7 0%, #e7ebef 48%, #f6f7f9 100%);
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  transform: perspective(1600px) rotateX(7deg) rotateY(-6deg);
+  transform-origin: 50% 60%;
+}
+
+html[data-theme="dark"] .poster-showcase {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 45%, rgba(46, 196, 182, 0.16), transparent 62%),
+    radial-gradient(ellipse 50% 40% at 80% 10%, rgba(46, 196, 182, 0.08), transparent 55%),
+    linear-gradient(180deg, #22282e 0%, #1c2126 50%, #252b31 100%);
+}
+
+.poster-showcase__viewport {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-x;
+}
+
+.poster-showcase__viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.poster-showcase__scene,
+.poster-showcase__rig,
+.poster-showcase__track {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.poster-showcase__track {
+  flex-wrap: nowrap;
+  will-change: transform;
+}
+
+.poster-showcase__set {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 100%;
+  gap: 16px;
+  padding-right: 16px;
+}
+
+.poster-showcase__card {
+  --tilt: 3.6deg;
+  position: relative;
+  flex: 0 0 auto;
+  height: 86%;
+  aspect-ratio: 4 / 5;
+  width: auto;
+  perspective: 1400px;
+  perspective-origin: 50% 70%;
+}
+
+.poster-showcase__card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+  pointer-events: none;
+  transform-origin: 50% 50%;
+  transform: rotateX(10deg) rotateY(-8deg) rotateZ(var(--tilt));
+  box-shadow: 0 16px 32px rgba(15, 23, 32, 0.18);
+}
+
+@media (max-width: 900px) {
+  .poster-showcase {
+    --showcase-h: min(72vh, 640px);
+  }
+
+  .poster-showcase__card {
+    height: 82%;
+  }
+
+  .poster-showcase__card img {
+    transform: rotateX(8deg) rotateY(-6deg) rotateZ(var(--tilt));
+  }
+}
+
+@media (max-width: 600px) {
+  .poster-showcase {
+    --showcase-h: min(68vh, 520px);
+  }
+
+  .poster-showcase__card {
+    height: 78%;
+  }
+
+  .poster-showcase__card img {
+    transform: rotateX(6deg) rotateY(-5deg) rotateZ(var(--tilt));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .creative-works__eyebrow {
+    animation: none;
+  }
+
+  .poster-showcase {
+    transform: none;
+  }
+
+  .poster-showcase__card {
+    transition: none;
+  }
+}

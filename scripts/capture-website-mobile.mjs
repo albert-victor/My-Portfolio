@@ -22,7 +22,7 @@ const TARGETS = [
     slug: "endemic-birds",
     url: "https://endemic-birds.mwamalumbilialbart.workers.dev/",
   },
-  { slug: "meleji", url: "https://meleji.mwamalumbilialbart.workers.dev/" },
+  { slug: "meleji", url: "https://melejiexperience.com/" },
 ];
 
 const refresh = new Set(
